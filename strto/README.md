@@ -22,7 +22,7 @@
 ## 调用入口
 
 ```go
-import "github.com/lily-study-utils/goutils"
+import "github.com/lily0749labs/goutils"
 
 port, err := goutils.StrTo.ParseInt("8080")
 timeout := goutils.StrTo.DurationOrZero("30s")
@@ -31,7 +31,7 @@ timeout := goutils.StrTo.DurationOrZero("30s")
 需要检查切片元素错误时导入子包：
 
 ```go
-import strutil "github.com/lily-study-utils/goutils/strto"
+import strutil "github.com/lily0749labs/goutils/strto"
 ```
 
 ## 功能列表
